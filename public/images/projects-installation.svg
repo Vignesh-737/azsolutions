@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="projBg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071A3D"/>
+      <stop offset="100%" stop-color="#172C79"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#projBg)"/>
+  <!-- Horizon line -->
+  <rect x="0" y="390" width="800" height="130" fill="#041029"/>
+  <!-- Architectural building silhouette -->
+  <rect x="90" y="120" width="230" height="270" rx="8" fill="#101F50" stroke="#334155" stroke-width="2"/>
+  <g fill="#38BDF8" fill-opacity="0.18">
+    <rect x="120" y="155" width="45" height="32" rx="4"/><rect x="185" y="155" width="45" height="32" rx="4"/><rect x="250" y="155" width="45" height="32" rx="4"/>
+    <rect x="120" y="210" width="45" height="32" rx="4"/><rect x="185" y="210" width="45" height="32" rx="4"/><rect x="250" y="210" width="45" height="32" rx="4"/>
+    <rect x="120" y="265" width="45" height="32" rx="4"/><rect x="185" y="265" width="45" height="32" rx="4"/><rect x="250" y="265" width="45" height="32" rx="4"/>
+  </g>
+  <!-- Automated Sliding Gate -->
+  <g transform="translate(335, 245)">
+    <rect x="0" y="20" width="360" height="125" rx="6" fill="#0F172A" stroke="#64748B" stroke-width="3"/>
+    <g stroke="#475569" stroke-width="4">
+      <line x1="40" y1="20" x2="40" y2="145"/>
+      <line x1="80" y1="20" x2="80" y2="145"/>
+      <line x1="120" y1="20" x2="120" y2="145"/>
+      <line x1="160" y1="20" x2="160" y2="145"/>
+      <line x1="200" y1="20" x2="200" y2="145"/>
+      <line x1="240" y1="20" x2="240" y2="145"/>
+      <line x1="280" y1="20" x2="280" y2="145"/>
+      <line x1="320" y1="20" x2="320" y2="145"/>
+    </g>
+    <!-- Gate Motor -->
+    <rect x="-25" y="95" width="76" height="52" rx="8" fill="#E2E8F0" stroke="#F7941D" stroke-width="2.5"/>
+    <circle cx="13" cy="118" r="6" fill="#F7941D"/>
+  </g>
+  <!-- Perimeter Pillar & Camera -->
+  <rect x="690" y="185" width="38" height="205" rx="6" fill="#1E293B"/>
+  <rect x="674" y="198" width="24" height="14" rx="4" fill="#F7941D"/>
+  <path d="M674 205L560 270L610 315Z" fill="#F7941D" fill-opacity="0.1"/>
+</svg>

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="800" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071A3D"/>
+      <stop offset="55%" stop-color="#101F50"/>
+      <stop offset="100%" stop-color="#172C79"/>
+    </linearGradient>
+    <linearGradient id="metalLight" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="60%" stop-color="#CBD5E1"/>
+      <stop offset="100%" stop-color="#94A3B8"/>
+    </linearGradient>
+    <linearGradient id="metalDark" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#334155"/>
+      <stop offset="100%" stop-color="#0F172A"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#F7941D" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#F7941D" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="blueGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="560" rx="28" fill="url(#bgGrad)"/>
+
+  <!-- Subtle architectural grid -->
+  <g stroke="#FFFFFF" stroke-opacity="0.06" stroke-width="1">
+    <path d="M0 112H800M0 224H800M0 336H800M0 448H800"/>
+    <path d="M160 0V560M320 0V560M480 0V560M640 0V560"/>
+  </g>
+
+  <!-- Ambient glows -->
+  <circle cx="560" cy="210" r="220" fill="url(#amberGlow)"/>
+  <circle cx="230" cy="360" r="200" fill="url(#blueGlow)"/>
+
+  <!-- Radar / FOV scan arcs -->
+  <g stroke="#F7941D" stroke-opacity="0.25" stroke-width="1.5" stroke-dasharray="6 6">
+    <circle cx="380" cy="260" r="145"/>
+    <circle cx="380" cy="260" r="215"/>
+  </g>
+  <path d="M380 260 L130 430 L270 500 Z" fill="#F7941D" fill-opacity="0.07"/>
+
+  <!-- Wall Mounting Bracket -->
+  <rect x="615" y="140" width="28" height="120" rx="6" fill="url(#metalDark)" stroke="#475569" stroke-width="2"/>
+  <path d="M615 182L515 215V245L615 215Z" fill="#1E293B"/>
+  <rect x="495" y="205" width="34" height="44" rx="8" fill="#0F172A"/>
+
+  <!-- Sleek Bullet IP Camera -->
+  <g transform="translate(230, 150) rotate(-12)">
+    <!-- Sunshield -->
+    <path d="M40 20H250C268 20 282 32 286 48L240 48H28L40 20Z" fill="#E2E8F0"/>
+    <!-- Main body -->
+    <rect x="35" y="38" width="225" height="92" rx="18" fill="url(#metalLight)"/>
+    <rect x="195" y="38" width="65" height="92" rx="14" fill="url(#metalDark)"/>
+    <!-- Orange accent stripe -->
+    <rect x="168" y="38" width="10" height="92" fill="#F7941D"/>
+    <!-- Front bezel & lens -->
+    <ellipse cx="42" cy="84" rx="22" ry="44" fill="#0F172A" stroke="#64748B" stroke-width="3"/>
+    <ellipse cx="40" cy="84" rx="14" ry="29" fill="#020617"/>
+    <circle cx="38" cy="84" r="9" fill="#1E293B"/>
+    <circle cx="36" cy="81" r="3.5" fill="#38BDF8" fill-opacity="0.8"/>
+    <!-- IR LEDs -->
+    <circle cx="44" cy="60" r="2.2" fill="#F7941D"/>
+    <circle cx="44" cy="108" r="2.2" fill="#F7941D"/>
+    <circle cx="30" cy="70" r="2" fill="#EF4444"/>
+  </g>
+
+  <!-- Secondary Dome Camera (Foreground Lower Right) -->
+  <g transform="translate(470, 325)">
+    <ellipse cx="110" cy="40" rx="95" ry="26" fill="url(#metalLight)"/>
+    <ellipse cx="110" cy="46" rx="82" ry="20" fill="#1E293B"/>
+    <path d="M35 46C35 102 68 138 110 138C152 138 185 102 185 46H35Z" fill="#0F172A" fill-opacity="0.92" stroke="#475569" stroke-width="2"/>
+    <circle cx="110" cy="88" r="24" fill="#020617" stroke="#334155" stroke-width="2"/>
+    <circle cx="110" cy="88" r="11" fill="#172C79"/>
+    <circle cx="106" cy="84" r="3.5" fill="#38BDF8"/>
+    <circle cx="130" cy="64" r="3" fill="#F7941D"/>
+  </g>
+
+  <!-- Glass status badge -->
+  <g transform="translate(56, 390)">
+    <rect width="265" height="96" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1.5"/>
+    <circle cx="30" cy="34" r="7" fill="#22C55E"/>
+    <text x="48" y="39" font-family="system-ui, sans-serif" font-weight="700" font-size="14" fill="#FFFFFF">24/7 HD SURVEILLANCE</text>
+    <text x="24" y="64" font-family="system-ui, sans-serif" font-size="12" fill="#CBD5E1">Remote Mobile View • Night Vision</text>
+    <rect x="24" y="76" width="120" height="4" rx="2" fill="#F7941D"/>
+  </g>
+</svg>

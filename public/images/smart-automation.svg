@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" fill="none">
+  <defs>
+    <linearGradient id="smartBg" x1="0" y1="0" x2="800" y2="520" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#101F50"/>
+      <stop offset="100%" stop-color="#071A3D"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="24" fill="url(#smartBg)"/>
+
+  <!-- Smart Door Lock Panel -->
+  <g transform="translate(150, 75)">
+    <rect width="170" height="360" rx="28" fill="#0F172A" stroke="#475569" stroke-width="3"/>
+    <rect x="18" y="22" width="134" height="316" rx="18" fill="#020617"/>
+    <!-- Keypad -->
+    <g fill="#CBD5E1" font-family="system-ui, sans-serif" font-weight="600" font-size="16" text-anchor="middle">
+      <text x="50" y="75">1</text><text x="85" y="75">2</text><text x="120" y="75">3</text>
+      <text x="50" y="110">4</text><text x="85" y="110">5</text><text x="120" y="110">6</text>
+      <text x="50" y="145">7</text><text x="85" y="145">8</text><text x="120" y="145">9</text>
+      <text x="50" y="180">*</text><text x="85" y="180">0</text><text x="120" y="180">#</text>
+    </g>
+    <!-- Fingerprint sensor -->
+    <circle cx="85" cy="238" r="24" fill="#172C79" stroke="#F7941D" stroke-width="2.5"/>
+    <path d="M75 244C75 235 80 230 85 230C90 230 95 235 95 244" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <path d="M80 246C80 239 82 236 85 236C88 236 90 239 90 246" stroke="#F7941D" stroke-width="2" stroke-linecap="round"/>
+    <!-- Door Handle -->
+    <rect x="42" y="286" width="145" height="22" rx="11" fill="#E2E8F0"/>
+  </g>
+
+  <!-- Smart Home Control Hub -->
+  <g transform="translate(405, 115)">
+    <rect width="260" height="190" rx="20" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="2"/>
+    <text x="24" y="40" font-family="system-ui, sans-serif" font-weight="700" font-size="15" fill="#FFFFFF">HOME AUTOMATION HUB</text>
+    <rect x="24" y="60" width="98" height="48" rx="10" fill="#F7941D" fill-opacity="0.2" stroke="#F7941D"/>
+    <text x="38" y="88" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#FFFFFF">Lighting ON</text>
+    <rect x="138" y="60" width="98" height="48" rx="10" fill="#38BDF8" fill-opacity="0.16" stroke="#38BDF8"/>
+    <text x="152" y="88" font-family="system-ui, sans-serif" font-weight="600" font-size="13" fill="#FFFFFF">Armed</text>
+    <rect x="24" y="124" width="212" height="42" rx="10" fill="#FFFFFF" fill-opacity="0.06"/>
+    <circle cx="46" cy="145" r="6" fill="#22C55E"/>
+    <text x="64" y="150" font-family="system-ui, sans-serif" font-size="12" fill="#CBD5E1">Main Door Locked • App Synced</text>
+  </g>
+</svg>

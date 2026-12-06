@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 110" fill="none">
+  <!-- AZ Monogram -->
+  <g fill="#071A3D">
+    <!-- A shape -->
+    <path d="M52 12H82L108 76H84L79 62H53L48 76H24L52 12ZM59 46H73L66 26L59 46Z"/>
+    <!-- Z shape interlocked -->
+    <path d="M90 12H164V29L118 61H164V76H86V60L132 28H90V12Z"/>
+  </g>
+  <!-- Small bullet camera cutout inside A bottom-left -->
+  <g fill="#FFFFFF">
+    <rect x="31" y="65" width="11" height="5" rx="1"/>
+    <rect x="42" y="66" width="3" height="3" rx="0.5"/>
+  </g>
+  <!-- Dome camera hanging off top-right of Z -->
+  <g transform="translate(166, 26)">
+    <rect x="0" y="0" width="22" height="5" rx="1.5" fill="#071A3D"/>
+    <path d="M3 5H19V8C19 13 15.5 17 11 17C6.5 17 3 13 3 8V5Z" fill="#071A3D"/>
+    <circle cx="11" cy="11" r="3.2" fill="#F7941D"/>
+    <circle cx="11" cy="11" r="1.4" fill="#071A3D"/>
+  </g>
+  <!-- Fingerprint motif under Z -->
+  <g transform="translate(128, 72)" stroke="#071A3D" stroke-width="1.6" stroke-linecap="round" fill="none">
+    <path d="M4 13C4 7.5 8 4 12 4C16 4 20 7.5 20 13"/>
+    <path d="M7 14C7 9.5 9.2 7 12 7C14.8 7 17 9.5 17 14"/>
+    <path d="M10 15C10 11.8 10.8 10 12 10C13.2 10 14 11.8 14 15"/>
+  </g>
+  <!-- SOLUTIONS wordmark -->
+  <text x="122" y="102" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-weight="800" font-size="22" letter-spacing="4.5" fill="#071A3D">SOLUTIONS</text>
+</svg>
