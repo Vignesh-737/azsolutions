@@ -1,5 +1,6 @@
 import React from "react";
 import Link from "next/link";
+import Image from "next/image";
 import {
   CheckCircle2,
   Wrench,
@@ -123,8 +124,19 @@ export default function HomePage() {
       <BrandMarquee />
 
       {/* C. Services Overview */}
-      <section className="overflow-x-clip bg-[#F8FAFC] py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-x-clip bg-[#F8FAFC] py-14 sm:py-20">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <Image
+            src="/images/studio/indoor-dome.jpg"
+            alt=""
+            fill
+            loading="lazy"
+            sizes="100vw"
+            className="object-cover object-center opacity-[0.06]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/80 via-[#F8FAFC]/70 to-[#F8FAFC]/90" />
+        </div>
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <DirectionalReveal direction="up">
             <div className="mx-auto max-w-2xl text-center">
               <span className="text-xs font-bold uppercase tracking-widest text-[#2563EB]">
@@ -168,6 +180,17 @@ export default function HomePage() {
 
       {/* D. Why Choose AZ SOLUTIONS */}
       <section className="relative overflow-x-clip bg-[#0B132B] py-14 text-white sm:py-20">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <Image
+            src="/images/studio/nvr-rack.jpg"
+            alt=""
+            fill
+            loading="lazy"
+            sizes="100vw"
+            className="object-cover object-center opacity-[0.15]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#0B132B]/90 via-[#0B132B]/80 to-[#16213E]/85" />
+        </div>
         <div
           aria-hidden="true"
           className="pointer-events-none absolute right-0 top-0 h-80 w-80 rounded-full bg-[#2563EB]/20 blur-[100px]"
@@ -218,8 +241,19 @@ export default function HomePage() {
       </section>
 
       {/* E. Product Categories */}
-      <section className="overflow-x-clip bg-white py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-x-clip bg-white py-14 sm:py-20">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <Image
+            src="/images/studio/fire-motion.jpg"
+            alt=""
+            fill
+            loading="lazy"
+            sizes="100vw"
+            className="object-cover object-center opacity-[0.05]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/85 via-white/75 to-white/90" />
+        </div>
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
             <DirectionalReveal direction="left" className="max-w-2xl">
               <span className="text-xs font-bold uppercase tracking-widest text-[#2563EB]">
@@ -266,8 +300,19 @@ export default function HomePage() {
       </section>
 
       {/* F. How It Works */}
-      <section className="overflow-x-clip bg-[#F8FAFC] py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-x-clip bg-[#F8FAFC] py-14 sm:py-20">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <Image
+            src="/images/studio/gate-motor.jpg"
+            alt=""
+            fill
+            loading="lazy"
+            sizes="100vw"
+            className="object-cover object-center opacity-[0.06]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/85 via-[#F8FAFC]/75 to-[#F8FAFC]/90" />
+        </div>
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <DirectionalReveal direction="up">
             <div className="mx-auto max-w-2xl text-center">
               <span className="text-xs font-bold uppercase tracking-widest text-[#2563EB]">
@@ -348,8 +393,19 @@ export default function HomePage() {
       </section>
 
       {/* H. Contact CTA Banner */}
-      <section className="overflow-x-clip bg-gradient-to-r from-[#0B132B] via-[#111C3A] to-[#16213E] py-14 text-white">
-        <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 text-center sm:px-6 lg:flex-row lg:px-8 lg:text-left">
+      <section className="relative overflow-x-clip bg-gradient-to-r from-[#0B132B] via-[#111C3A] to-[#16213E] py-14 text-white">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <Image
+            src="/images/studio/hero-cctv.jpg"
+            alt=""
+            fill
+            loading="lazy"
+            sizes="100vw"
+            className="object-cover object-center opacity-[0.16]"
+          />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0B132B]/90 via-[#111C3A]/85 to-[#16213E]/90" />
+        </div>
+        <div className="relative mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 text-center sm:px-6 lg:flex-row lg:px-8 lg:text-left">
           <DirectionalReveal direction="left">
             <div>
               <h2 className="text-2xl font-extrabold tracking-tight sm:text-4xl">

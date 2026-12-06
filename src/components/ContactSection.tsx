@@ -1,4 +1,5 @@
 import React from "react";
+import Image from "next/image";
 import { Phone, Mail, MapPin, Clock, User, ExternalLink } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 import { EnquiryForm } from "./EnquiryForm";
@@ -10,8 +11,19 @@ interface ContactSectionProps {
 
 export function ContactSection({ defaultService }: ContactSectionProps) {
   return (
-    <section id="enquiry" className="overflow-x-clip py-14 sm:py-20">
-      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+    <section id="enquiry" className="relative overflow-x-clip py-14 sm:py-20">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        <Image
+          src="/images/studio/indoor-dome.jpg"
+          alt=""
+          fill
+          loading="lazy"
+          sizes="100vw"
+          className="object-cover object-center opacity-[0.05]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/85 via-[#F8FAFC]/75 to-[#F8FAFC]/90" />
+      </div>
+      <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start lg:gap-10">
           {/* Left: Business Details */}
           <DirectionalReveal direction="left" className="lg:col-span-5 space-y-6">

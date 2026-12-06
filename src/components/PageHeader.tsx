@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 import { motion, useReducedMotion } from "framer-motion";
 
 interface PageHeaderProps {
@@ -14,6 +15,17 @@ export function PageHeader({ eyebrow, title, description }: PageHeaderProps) {
 
   return (
     <section className="relative overflow-hidden bg-gradient-to-br from-[#0B132B] via-[#111C3A] to-[#16213E] py-12 text-white sm:py-18">
+      <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+        <Image
+          src="/images/studio/hero-cctv.jpg"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-center opacity-[0.18]"
+        />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#0B132B]/90 via-[#111C3A]/85 to-[#16213E]/88" />
+      </div>
       <div
         aria-hidden="true"
         className="pointer-events-none absolute -top-24 right-0 h-72 w-72 rounded-full bg-[#2563EB]/25 blur-[100px]"
