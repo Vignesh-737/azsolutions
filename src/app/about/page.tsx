@@ -4,7 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { ShieldCheck, Compass, Wrench, Users, ArrowRight, MessageCircle } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
-import { Reveal } from "@/components/MotionPrimitives";
+import { DirectionalReveal, IconEntrance } from "@/components/MotionPrimitives";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 import { createPageMetadata } from "@/lib/seo";
 import { buildQuickWhatsAppUrl } from "@/lib/whatsapp";
@@ -53,9 +53,9 @@ export default function AboutPage() {
       />
 
       {/* Company Overview */}
-      <section className="py-16 sm:py-20 bg-white">
-        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-12 px-4 sm:px-6 lg:grid-cols-12 lg:px-8">
-          <div className="lg:col-span-6 space-y-5">
+      <section className="overflow-x-clip py-14 sm:py-20 bg-white">
+        <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-10 px-4 sm:px-6 lg:grid-cols-12 lg:gap-12 lg:px-8">
+          <DirectionalReveal direction="left" className="lg:col-span-6 space-y-5">
             <span className="text-xs font-bold uppercase tracking-widest text-[#F7941D]">
               Who We Are
             </span>
@@ -84,9 +84,9 @@ export default function AboutPage() {
                 {SITE_CONFIG.address.short}
               </p>
             </div>
-          </div>
+          </DirectionalReveal>
 
-          <div className="lg:col-span-6">
+          <DirectionalReveal direction="right" delay={0.1} className="lg:col-span-6">
             <div className="overflow-hidden rounded-3xl border border-[#071A3D]/10 bg-[#071A3D] p-2 shadow-xl">
               <Image
                 src="/images/smart-automation.svg"
@@ -96,41 +96,44 @@ export default function AboutPage() {
                 className="h-auto w-full rounded-2xl object-cover"
               />
             </div>
-          </div>
+          </DirectionalReveal>
         </div>
       </section>
 
       {/* Our Approach */}
-      <section className="py-16 sm:py-20 bg-[#F5F7FC]">
+      <section className="overflow-x-clip py-14 sm:py-20 bg-[#F8FAFC]">
         <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-          <Reveal>
+          <DirectionalReveal direction="up">
             <div className="mx-auto max-w-2xl text-center">
-              <span className="text-xs font-bold uppercase tracking-widest text-[#F7941D]">
+              <span className="text-xs font-bold uppercase tracking-widest text-[#2563EB]">
                 Our Approach
               </span>
-              <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#071A3D] sm:text-4xl">
+              <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#0F172A] sm:text-4xl">
                 How We Help You Secure Your Property
               </h2>
             </div>
-          </Reveal>
+          </DirectionalReveal>
 
           <div className="mt-12 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
             {APPROACH_PILLARS.map((pillar, idx) => {
               const Icon = pillar.icon;
+              const dir = idx === 0 ? "left" : idx === 3 ? "right" : "up";
               return (
-                <Reveal key={pillar.title} delay={idx * 0.05}>
-                  <div className="h-full rounded-2xl border border-[#071A3D]/8 bg-white p-6 shadow-sm">
-                    <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#071A3D] text-[#F7941D]">
-                      <Icon className="h-5 w-5" aria-hidden="true" />
-                    </div>
-                    <h3 className="mt-4 text-lg font-bold text-[#071A3D]">
+                <DirectionalReveal key={pillar.title} direction={dir} delay={idx * 0.07} className="h-full">
+                  <div className="h-full rounded-2xl border border-slate-200/80 bg-white p-6 shadow-sm">
+                    <IconEntrance delay={0.1 + idx * 0.05}>
+                      <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-[#0B132B] text-[#38BDF8]">
+                        <Icon className="h-5 w-5" aria-hidden="true" />
+                      </div>
+                    </IconEntrance>
+                    <h3 className="mt-4 text-lg font-bold text-[#0F172A]">
                       {pillar.title}
                     </h3>
                     <p className="mt-2 text-sm leading-relaxed text-slate-600">
                       {pillar.description}
                     </p>
                   </div>
-                </Reveal>
+                </DirectionalReveal>
               );
             })}
           </div>

@@ -58,3 +58,44 @@ body {
   border: 1px solid rgba(255, 255, 255, 0.12);
   box-shadow: 0 16px 40px -12px rgba(4, 10, 26, 0.45);
 }
+
+/* Infinite Seamless Brand Marquee */
+@keyframes az-marquee-rtl {
+  0% {
+    transform: translate3d(0%, 0, 0);
+  }
+  100% {
+    transform: translate3d(-50%, 0, 0);
+  }
+}
+
+@keyframes az-marquee-ltr {
+  0% {
+    transform: translate3d(-50%, 0, 0);
+  }
+  100% {
+    transform: translate3d(0%, 0, 0);
+  }
+}
+
+.animate-marquee-rtl {
+  animation: az-marquee-rtl 38s linear infinite;
+  will-change: transform;
+}
+
+.animate-marquee-ltr {
+  animation: az-marquee-ltr 42s linear infinite;
+  will-change: transform;
+}
+
+.marquee-wrapper:hover .animate-marquee-rtl,
+.marquee-wrapper:hover .animate-marquee-ltr {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-marquee-rtl,
+  .animate-marquee-ltr {
+    animation: none;
+  }
+}

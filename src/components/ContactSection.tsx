@@ -2,6 +2,7 @@ import React from "react";
 import { Phone, Mail, MapPin, Clock, User, ExternalLink } from "lucide-react";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 import { EnquiryForm } from "./EnquiryForm";
+import { DirectionalReveal } from "./MotionPrimitives";
 
 interface ContactSectionProps {
   defaultService?: string;
@@ -9,11 +10,11 @@ interface ContactSectionProps {
 
 export function ContactSection({ defaultService }: ContactSectionProps) {
   return (
-    <section id="enquiry" className="py-16 sm:py-20">
+    <section id="enquiry" className="overflow-x-clip py-14 sm:py-20">
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-start">
+        <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start lg:gap-10">
           {/* Left: Business Details */}
-          <div className="lg:col-span-5 space-y-6">
+          <DirectionalReveal direction="left" className="lg:col-span-5 space-y-6">
             <div>
               <span className="text-xs font-bold uppercase tracking-widest text-[#F7941D]">
                 Get In Touch
@@ -123,12 +124,12 @@ export function ContactSection({ defaultService }: ContactSectionProps) {
                 </div>
               </div>
             </div>
-          </div>
+          </DirectionalReveal>
 
           {/* Right: WhatsApp Enquiry Form */}
-          <div className="lg:col-span-7">
+          <DirectionalReveal direction="right" delay={0.1} className="lg:col-span-7">
             <EnquiryForm defaultService={defaultService} />
-          </div>
+          </DirectionalReveal>
         </div>
       </div>
     </section>

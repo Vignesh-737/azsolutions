@@ -29,7 +29,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       "We design and install tailored CCTV surveillance networks for homes, apartments, offices, warehouses, and retail spaces. From blind-spot assessment to clean cabling and mobile app configuration, every system is built for clear day-and-night monitoring.",
     iconName: "Camera",
-    image: "/images/hero-cctv.svg",
+    image: "/images/studio/hero-cctv.jpg",
     applications: [
       "Independent homes, villas, and apartment complexes",
       "Retail showrooms, offices, and commercial buildings",
@@ -51,7 +51,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       "Our comprehensive security systems bring together cameras, sensors, intercoms, and central monitoring controls into a cohesive setup customized for your property layout and daily operational needs.",
     iconName: "ShieldCheck",
-    image: "/images/products-showcase.svg",
+    image: "/images/studio/nvr-rack.jpg",
     applications: [
       "Gated communities and multi-tenant commercial complexes",
       "Corporate offices and sensitive storage rooms",
@@ -73,7 +73,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       "Upgrade your living or workspace with intuitive automation solutions. Control lighting, curtains, climate, and security scenes effortlessly through smartphone apps, scheduled routines, or sleek smart switches.",
     iconName: "Home",
-    image: "/images/smart-automation.svg",
+    image: "/images/real/smart-lock.jpg",
     applications: [
       "Modern apartments and luxury villas",
       "Smart conference rooms and executive offices",
@@ -95,7 +95,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       "Regulate who enters your premises with dependable biometric, RFID, and keypad access control systems. Ideal for tracking staff attendance, securing server rooms, and managing resident or visitor entry.",
     iconName: "KeyRound",
-    image: "/images/projects-installation.svg",
+    image: "/images/real/biometric-access.jpg",
     applications: [
       "Corporate offices, IT workspaces, and co-working hubs",
       "Apartment main lobbies and lift access control",
@@ -117,7 +117,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       "Protect your property when unattended with responsive intrusion alarm systems. Equipped with motion sensors, magnetic door contacts, and loud deterrent sirens, our alarm setups alert you immediately when perimeter breaches occur.",
     iconName: "BellRing",
-    image: "/images/products-showcase.svg",
+    image: "/images/studio/fire-motion.jpg",
     applications: [
       "Retail stores, jewellery counters, and commercial offices after hours",
       "Independent homes and vacation properties",
@@ -139,7 +139,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       "Safeguard occupants and property with dependable fire detection and alarm systems. We supply and install smoke detectors, heat sensors, manual call points, and control panels suited for residential buildings and commercial spaces.",
     iconName: "Flame",
-    image: "/images/projects-installation.svg",
+    image: "/images/studio/fire-motion.jpg",
     applications: [
       "Commercial buildings, offices, and retail establishments",
       "Apartment basements, corridors, and utility rooms",
@@ -161,7 +161,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       "Replace traditional keys with sleek, durable smart door locks. Enjoy effortless keyless entry for family members, temporary passcodes for guests, and real-time lock status monitoring right from your phone.",
     iconName: "Lock",
-    image: "/images/smart-automation.svg",
+    image: "/images/real/smart-lock.jpg",
     applications: [
       "Main entrance doors of apartments and independent homes",
       "Private office cabins and Airbnb / rental properties",
@@ -183,7 +183,7 @@ export const SERVICES: ServiceItem[] = [
     fullDescription:
       "Add convenience and perimeter security to your driveway or commercial entrance with smooth, heavy-duty automatic gate motors. Operate sliding or swing gates remotely without stepping out of your vehicle.",
     iconName: "DoorOpen",
-    image: "/images/projects-installation.svg",
+    image: "/images/studio/gate-motor.jpg",
     applications: [
       "Independent villas and residential driveways",
       "Gated apartment complexes and housing societies",

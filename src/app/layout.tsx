@@ -5,6 +5,7 @@ import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { FloatingWhatsAppButton } from "@/components/WhatsAppButton";
 import { IntroLoader } from "@/components/IntroLoader";
+import { ScrollProgressBar } from "@/components/MotionPrimitives";
 import { createPageMetadata, getLocalBusinessJsonLd } from "@/lib/seo";
 
 const plusJakarta = Plus_Jakarta_Sans({
@@ -39,7 +40,8 @@ export default function RootLayout({
       suppressHydrationWarning
       className={`${plusJakarta.variable} ${inter.variable} h-full antialiased`}
     >
-      <body suppressHydrationWarning className="min-h-full flex flex-col bg-[#F5F7FC] text-[#071A3D]">
+      <body suppressHydrationWarning className="min-h-full flex flex-col bg-[#F8FAFC] text-[#0F172A]">
+        <ScrollProgressBar />
         <IntroLoader />
         <script
           type="application/ld+json"

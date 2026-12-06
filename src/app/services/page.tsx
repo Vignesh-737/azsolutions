@@ -4,6 +4,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CheckCircle2, MessageCircle, ArrowRight } from "lucide-react";
 import { PageHeader } from "@/components/PageHeader";
+import { DirectionalReveal } from "@/components/MotionPrimitives";
 import { SERVICES } from "@/data/services";
 import { createPageMetadata } from "@/lib/seo";
 import { buildQuickWhatsAppUrl } from "@/lib/whatsapp";
@@ -40,8 +41,8 @@ export default function ServicesPage() {
       </div>
 
       {/* Detailed Service Sections */}
-      <section className="py-12 sm:py-16 bg-[#F5F7FC]">
-        <div className="mx-auto max-w-7xl space-y-12 px-4 sm:px-6 lg:px-8">
+      <section className="overflow-x-clip py-12 sm:py-16 bg-[#F8FAFC]">
+        <div className="mx-auto max-w-7xl space-y-10 px-4 sm:space-y-12 sm:px-6 lg:px-8">
           {SERVICES.map((service, index) => {
             const isReversed = index % 2 === 1;
             const whatsappHref = buildQuickWhatsAppUrl(
@@ -49,10 +50,14 @@ export default function ServicesPage() {
             );
 
             return (
-              <article
+              <DirectionalReveal
                 key={service.id}
+                direction={isReversed ? "right" : "left"}
+                delay={0.04}
+              >
+              <article
                 id={service.slug}
-                className="scroll-mt-24 overflow-hidden rounded-3xl border border-[#071A3D]/10 bg-white shadow-sm"
+                className="scroll-mt-24 overflow-hidden rounded-3xl border border-slate-200/80 bg-white shadow-sm"
               >
                 <div className="grid grid-cols-1 lg:grid-cols-12">
                   {/* Visual */}
@@ -148,6 +153,7 @@ export default function ServicesPage() {
                   </div>
                 </div>
               </article>
+              </DirectionalReveal>
             );
           })}
         </div>

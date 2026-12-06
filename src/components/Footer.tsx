@@ -4,13 +4,15 @@ import { Phone, Mail, MapPin, MessageCircle } from "lucide-react";
 import { AZLogo } from "./AZLogo";
 import { SITE_CONFIG } from "@/lib/siteConfig";
 import { buildQuickWhatsAppUrl } from "@/lib/whatsapp";
+import { DirectionalReveal } from "./MotionPrimitives";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="bg-[#0B132B] text-white border-t border-white/10">
-      <div className="mx-auto max-w-7xl px-4 py-14 sm:px-6 lg:px-8">
+    <footer className="overflow-x-clip bg-[#0B132B] text-white border-t border-white/10">
+      <DirectionalReveal direction="up">
+        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 sm:py-14 lg:px-8">
         <div className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-4">
           {/* Brand Column */}
           <div className="space-y-4">
@@ -168,6 +170,7 @@ export function Footer() {
           <p>Serving Residential &amp; Commercial Clients.</p>
         </div>
       </div>
+      </DirectionalReveal>
     </footer>
   );
 }

@@ -41,7 +41,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "Sample configuration illustrating multi-angle outdoor bullet cameras and indoor dome coverage with smartphone remote viewing.",
     scope: "Outdoor Bullet + Indoor Dome + NVR",
-    image: "/images/hero-cctv.svg",
+    image: "/images/studio/hero-cctv.jpg",
     isSamplePlaceholder: true,
   },
   {
@@ -51,7 +51,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "Sample deployment layout for multi-floor retail and commercial spaces covering entry lobbies, billing counters, and parking.",
     scope: "IP Surveillance + Centralized NVR",
-    image: "/images/products-showcase.svg",
+    image: "/images/studio/nvr-rack.jpg",
     isSamplePlaceholder: true,
   },
   {
@@ -61,7 +61,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "Sample workspace security setup integrating reception monitoring, corridor cameras, and after-hours motion alerts.",
     scope: "Indoor Dome Cameras + Intrusion Sensors",
-    image: "/images/projects-installation.svg",
+    image: "/images/studio/indoor-dome.jpg",
     isSamplePlaceholder: true,
   },
   {
@@ -71,7 +71,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "Sample access control configuration for office doors and restricted zones using biometric terminals and electromagnetic locks.",
     scope: "Biometric Terminal + EM Lock + Exit Switch",
-    image: "/images/projects-installation.svg",
+    image: "/images/real/biometric-access.jpg",
     isSamplePlaceholder: true,
   },
   {
@@ -81,7 +81,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "Sample residential automation layout combining keyless smart locks, video door phones, and smart lighting control.",
     scope: "Smart Lock + Video Door Phone + Smart Panels",
-    image: "/images/smart-automation.svg",
+    image: "/images/real/smart-lock.jpg",
     isSamplePlaceholder: true,
   },
   {
@@ -91,7 +91,7 @@ export const PROJECTS: ProjectItem[] = [
     description:
       "Sample driveway automation setup featuring a motorized sliding gate operator, safety photocell sensors, and entry camera.",
     scope: "Sliding Gate Motor + Remote + Safety Beam",
-    image: "/images/projects-installation.svg",
+    image: "/images/studio/gate-motor.jpg",
     isSamplePlaceholder: true,
   },
 ];

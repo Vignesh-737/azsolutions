@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 140 48" fill="none">
+  <circle cx="22" cy="24" r="13" fill="#0077C8"/>
+  <path d="M16 29V19L28 29V19" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="44" y="32" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif" font-weight="800" font-size="25" fill="#0077C8">Nice</text>
+</svg>

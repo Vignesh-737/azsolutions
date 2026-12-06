@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0B132B"/>
+  <!-- PIR Motion Sensor -->
+  <g transform="translate(245, 65)">
+    <rect width="150" height="210" rx="28" fill="#E2E8F0"/>
+    <rect x="24" y="32" width="102" height="106" rx="18" fill="#0F172A"/>
+    <path d="M40 75H110M40 95H110M40 115H110" stroke="#334155" stroke-width="2"/>
+    <circle cx="75" cy="168" r="7" fill="#EF4444"/>
+  </g>
+  <!-- Detection Waves -->
+  <path d="M180 140C160 165 160 205 180 230" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M150 120C120 158 120 212 150 250" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M460 140C480 165 480 205 460 230" stroke="#38BDF8" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M490 120C520 158 520 212 490 250" stroke="#38BDF8" stroke-opacity="0.5" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="320" y="346" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="14" letter-spacing="2" fill="#94A3B8">PIR MOTION &amp; INTRUSION SENSORS</text>
+</svg>

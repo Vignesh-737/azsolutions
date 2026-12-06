@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" fill="none">
+  <rect width="640" height="400" fill="#0B132B"/>
+  <!-- Indoor Monitor -->
+  <g transform="translate(115, 75)">
+    <rect width="240" height="175" rx="16" fill="#E2E8F0" stroke="#94A3B8" stroke-width="2"/>
+    <rect x="14" y="14" width="212" height="125" rx="8" fill="#0F172A"/>
+    <circle cx="120" cy="70" r="24" fill="#1E293B"/>
+    <path d="M92 122C92 106 105 96 120 96C135 96 148 106 148 122" fill="#38BDF8" fill-opacity="0.4"/>
+    <circle cx="188" cy="156" r="8" fill="#22C55E"/>
+    <circle cx="212" cy="156" r="8" fill="#2563EB"/>
+  </g>
+  <!-- Outdoor Door Station -->
+  <g transform="translate(405, 85)">
+    <rect width="105" height="215" rx="16" fill="#1E293B" stroke="#64748B" stroke-width="2.5"/>
+    <circle cx="52" cy="52" r="18" fill="#020617" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="52" cy="52" r="7" fill="#38BDF8"/>
+    <rect x="26" y="92" width="52" height="36" rx="4" fill="#0F172A"/>
+    <circle cx="52" cy="164" r="18" fill="#2563EB"/>
+    <path d="M46 164H58M52 158V170" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+  <text x="320" y="346" text-anchor="middle" font-family="system-ui, sans-serif" font-weight="700" font-size="14" letter-spacing="2" fill="#94A3B8">VIDEO DOOR PHONE INTERCOM</text>
+</svg>
