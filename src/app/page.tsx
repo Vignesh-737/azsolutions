@@ -13,7 +13,6 @@ import {
   FileText,
   ArrowRight,
   MessageCircle,
-  Camera,
 } from "lucide-react";
 import { Hero } from "@/components/Hero";
 import { BrandMarquee } from "@/components/BrandMarquee";
@@ -63,17 +62,17 @@ const WHY_CHOOSE_ITEMS = [
 ];
 
 const HOME_PRODUCT_CATEGORIES = [
-  "IP Cameras",
-  "Dome Cameras",
-  "Bullet Cameras",
-  "PTZ Cameras",
-  "DVR and NVR Systems",
-  "Video Door Phones",
-  "Smart Locks",
-  "Access Control Devices",
-  "Alarm Systems",
-  "Fire Detection Systems",
-  "Automatic Gate Motors",
+  { name: "IP Cameras", image: "/images/studio/hero-cctv.jpg" },
+  { name: "Dome Cameras", image: "/images/studio/indoor-dome.jpg" },
+  { name: "Bullet Cameras", image: "/images/studio/hero-cctv.jpg" },
+  { name: "PTZ Cameras", image: "/images/real/ptz-camera.jpg" },
+  { name: "DVR and NVR Systems", image: "/images/studio/nvr-rack.jpg" },
+  { name: "Video Door Phones", image: "/images/real/video-door-phone.jpg" },
+  { name: "Smart Locks", image: "/images/real/smart-lock.jpg" },
+  { name: "Access Control Devices", image: "/images/real/biometric-access.jpg" },
+  { name: "Alarm Systems", image: "/images/studio/fire-motion.jpg" },
+  { name: "Fire Detection Systems", image: "/images/studio/fire-motion.jpg" },
+  { name: "Automatic Gate Motors", image: "/images/studio/gate-motor.jpg" },
 ];
 
 const HOW_IT_WORKS_STEPS = [
@@ -132,9 +131,9 @@ export default function HomePage() {
             fill
             loading="lazy"
             sizes="100vw"
-            className="object-cover object-center opacity-[0.06]"
+            className="object-cover object-center opacity-55"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/80 via-[#F8FAFC]/70 to-[#F8FAFC]/90" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/70 via-[#F8FAFC]/55 to-[#F8FAFC]/75" />
         </div>
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <DirectionalReveal direction="up">
@@ -187,9 +186,9 @@ export default function HomePage() {
             fill
             loading="lazy"
             sizes="100vw"
-            className="object-cover object-center opacity-[0.15]"
+            className="object-cover object-center opacity-55"
           />
-          <div className="absolute inset-0 bg-gradient-to-br from-[#0B132B]/90 via-[#0B132B]/80 to-[#16213E]/85" />
+          <div className="absolute inset-0 bg-gradient-to-br from-[#0B132B]/70 via-[#0B132B]/55 to-[#16213E]/65" />
         </div>
         <div
           aria-hidden="true"
@@ -249,9 +248,9 @@ export default function HomePage() {
             fill
             loading="lazy"
             sizes="100vw"
-            className="object-cover object-center opacity-[0.05]"
+            className="object-cover object-center opacity-50"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-white/85 via-white/75 to-white/90" />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/70 via-white/55 to-white/75" />
         </div>
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
@@ -262,14 +261,14 @@ export default function HomePage() {
               <h2 className="mt-2 text-2xl font-extrabold tracking-tight text-[#0F172A] sm:text-4xl">
                 Product Categories We Supply &amp; Install
               </h2>
-              <p className="mt-3 text-sm text-slate-600 sm:text-base">
+              <p className="mt-3 text-sm text-slate-700 sm:text-base">
                 Explore our range of surveillance cameras, recording units, smart locks, and safety devices. Request a customized quote based on your site requirements.
               </p>
             </DirectionalReveal>
             <DirectionalReveal direction="right">
               <Link
                 href="/products/"
-                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-[#F8FAFC] px-5 py-3 text-sm font-bold text-[#0F172A] transition hover:border-[#2563EB] hover:bg-white"
+                className="inline-flex items-center gap-2 rounded-xl border border-slate-200 bg-white/90 px-5 py-3 text-sm font-bold text-[#0F172A] shadow-sm backdrop-blur-sm transition hover:border-[#2563EB] hover:bg-white"
               >
                 <span>Browse All Products</span>
                 <ArrowRight className="h-4 w-4" aria-hidden="true" />
@@ -280,18 +279,27 @@ export default function HomePage() {
           <div className="mt-10 grid grid-cols-1 gap-3.5 xs:grid-cols-2 sm:grid-cols-3 lg:grid-cols-4">
             {HOME_PRODUCT_CATEGORIES.map((category, idx) => (
               <DirectionalReveal
-                key={category}
+                key={category.name}
                 direction={idx % 2 === 0 ? "scale" : getGridDirection(idx, 4)}
                 delay={(idx % 4) * 0.06}
               >
                 <Link
                   href="/products/"
-                  className="group flex items-center gap-3 rounded-2xl border border-slate-200/80 bg-[#F8FAFC]/80 p-4 transition hover:border-[#2563EB]/50 hover:bg-white hover:shadow-md"
+                  className="group flex items-center gap-3 rounded-2xl border border-slate-200/80 bg-white/92 p-3 shadow-sm backdrop-blur-md transition hover:border-[#2563EB]/50 hover:bg-white hover:shadow-md"
                 >
-                  <div className="flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#0B132B] text-[#38BDF8] transition group-hover:bg-[#2563EB] group-hover:text-white">
-                    <Camera className="h-4 w-4" aria-hidden="true" />
+                  <div className="relative h-12 w-12 shrink-0 overflow-hidden rounded-xl bg-[#0B132B]">
+                    <Image
+                      src={category.image}
+                      alt={category.name}
+                      width={96}
+                      height={96}
+                      loading="lazy"
+                      className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-110"
+                    />
                   </div>
-                  <span className="text-sm font-bold text-[#0F172A]">{category}</span>
+                  <span className="text-sm font-bold text-[#0F172A] group-hover:text-[#2563EB] transition-colors">
+                    {category.name}
+                  </span>
                 </Link>
               </DirectionalReveal>
             ))}
@@ -308,9 +316,9 @@ export default function HomePage() {
             fill
             loading="lazy"
             sizes="100vw"
-            className="object-cover object-center opacity-[0.06]"
+            className="object-cover object-center opacity-55"
           />
-          <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/85 via-[#F8FAFC]/75 to-[#F8FAFC]/90" />
+          <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/70 via-[#F8FAFC]/55 to-[#F8FAFC]/75" />
         </div>
         <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <DirectionalReveal direction="up">
@@ -361,8 +369,19 @@ export default function HomePage() {
       </section>
 
       {/* G. Projects / Gallery Preview */}
-      <section className="overflow-x-clip bg-white py-14 sm:py-20">
-        <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+      <section className="relative overflow-x-clip bg-white py-14 sm:py-20">
+        <div aria-hidden="true" className="pointer-events-none absolute inset-0">
+          <Image
+            src="/images/real/smart-lock.jpg"
+            alt=""
+            fill
+            loading="lazy"
+            sizes="100vw"
+            className="object-cover object-center opacity-50"
+          />
+          <div className="absolute inset-0 bg-gradient-to-b from-white/75 via-white/60 to-white/80" />
+        </div>
+        <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
           <div className="mb-10 flex flex-col items-start justify-between gap-4 md:flex-row md:items-end">
             <DirectionalReveal direction="left" className="max-w-2xl">
               <span className="text-xs font-bold uppercase tracking-widest text-[#2563EB]">
@@ -401,9 +420,9 @@ export default function HomePage() {
             fill
             loading="lazy"
             sizes="100vw"
-            className="object-cover object-center opacity-[0.16]"
+            className="object-cover object-center opacity-55"
           />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#0B132B]/90 via-[#111C3A]/85 to-[#16213E]/90" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0B132B]/75 via-[#111C3A]/65 to-[#16213E]/75" />
         </div>
         <div className="relative mx-auto flex max-w-7xl flex-col items-center justify-between gap-6 px-4 text-center sm:px-6 lg:flex-row lg:px-8 lg:text-left">
           <DirectionalReveal direction="left">

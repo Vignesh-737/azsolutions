@@ -22,9 +22,9 @@ export function PageHeader({ eyebrow, title, description }: PageHeaderProps) {
           fill
           priority
           sizes="100vw"
-          className="object-cover object-center opacity-[0.18]"
+          className="object-cover object-center opacity-55"
         />
-        <div className="absolute inset-0 bg-gradient-to-br from-[#0B132B]/90 via-[#111C3A]/85 to-[#16213E]/88" />
+        <div className="absolute inset-0 bg-gradient-to-br from-[#0B132B]/75 via-[#111C3A]/65 to-[#16213E]/70" />
       </div>
       <div
         aria-hidden="true"

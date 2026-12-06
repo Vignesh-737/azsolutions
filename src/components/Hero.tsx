@@ -99,7 +99,7 @@ export function Hero() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center opacity-30"
+            className="object-cover object-center opacity-55"
           />
         </motion.div>
       </motion.div>
@@ -107,7 +107,7 @@ export function Hero() {
       {/* Dark Navy Gradient Overlay for Contrast + Architectural Grid */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#060C1F]/95 via-[#0B132B]/88 to-[#111C3A]/85"
+        className="pointer-events-none absolute inset-0 bg-gradient-to-br from-[#060C1F]/80 via-[#0B132B]/65 to-[#111C3A]/60"
       />
       <div
         aria-hidden="true"

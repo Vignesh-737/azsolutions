@@ -19,9 +19,9 @@ export function ContactSection({ defaultService }: ContactSectionProps) {
           fill
           loading="lazy"
           sizes="100vw"
-          className="object-cover object-center opacity-[0.05]"
+          className="object-cover object-center opacity-55"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/85 via-[#F8FAFC]/75 to-[#F8FAFC]/90" />
+        <div className="absolute inset-0 bg-gradient-to-b from-[#F8FAFC]/70 via-[#F8FAFC]/55 to-[#F8FAFC]/75" />
       </div>
       <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 gap-8 lg:grid-cols-12 lg:items-start lg:gap-10">
